@@ -1,0 +1,85 @@
+AUTH APIs
+
+POST http://localhost:5000/api/auth/signup
+
+POST http://localhost:5000/api/auth/login
+
+POST http://localhost:5000/api/auth/refresh-token
+
+POST http://localhost:5000/api/auth/logout
+
+POST http://localhost:5000/api/auth/forgot-password
+
+POST http://localhost:5000/api/auth/reset-password
+
+GET  http://localhost:5000/api/auth/verify-email/:token
+
+
+BOARD APIs
+
+POST http://localhost:5000/boards
+
+GET http://localhost:5000/boards/686f123abc456
+
+PUT http://localhost:5000/boards/686f123abc456
+
+DELETE http://localhost:5000/boards/686f123abc456
+
+
+LIST APIs
+
+POST http://localhost:5000/lists
+
+GET http://localhost:5000/lists/board/686f123abc456
+
+GET http://localhost:5000/lists/687a123abc456
+
+PUT http://localhost:5000/lists/687a123abc456
+
+DELETE http://localhost:5000/lists/687a123abc456
+
+
+CARD APIs
+
+POST http://localhost:5000/card
+
+GET http://localhost:5000/card/column/687b123abc456
+
+GET http://localhost:5000/card/687c123abc456
+
+PUT http://localhost:5000/card/687c123abc456
+
+DELETE http://localhost:5000/card/687c123abc456
+
+
+
+CHECKLIST APIs
+
+POST   http://localhost:5000/checklist
+
+GET    http://localhost:5000/checklist/card/:cardId
+
+GET    http://localhost:5000/checklist/:id
+
+PUT    http://localhost:5000/checklist/:id
+
+DELETE http://localhost:5000/checklist/:id
+
+CHECKLIST ITEM APIs
+
+POST   http://localhost:5000/checklist/687d123abc456/items
+
+PUT    http://localhost:5000/checklist/687d123abc456/items/687e123abc456
+
+DELETE http://localhost:5000/checklist/687d123abc456/items/687e123abc456
+
+
+COMMENT APIs
+
+POST http://localhost:5000/comment
+
+GET http://localhost:5000/comment/card/687c123abc456
+
+PUT http://localhost:5000/comment/687f123abc456
+
+DELETE http://localhost:5000/comment/687f123abc456
